@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sindhuuja S D | Computer Science & Business Systems Engineer</title>
+  <meta name="description" content="Portfolio of Sindhuuja S D — B.Tech Computer Science & Business Systems student at Bannari Amman Institute of Technology. React.js, Node.js, Firebase & MongoDB developer building impactful web applications.">
+  <meta name="theme-color" content="#05070f">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">INITIALIZING PORTFOLIO...</div>
+  </div>
+
+  <!-- Background Layers -->
+  <canvas id="particle-canvas"></canvas>
+  <div id="mouse-glow"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">&lt;</span>Sindhuuja<span class="logo-accent">.Dev/&gt;</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero"     class="nav-link active">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Journey</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+        <li><a href="https://drive.google.com/file/d/1o229WRvcZFBqtNSr-udvapdRVtdOedNy/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-link">Resume</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          <span>Open to Internships</span>
+        </div>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==========================================================================
+       1. HERO SECTION
+       ========================================================================== -->
+    <section id="hero" class="hero-section section">
+      <div class="container">
+        <div class="hero-grid">
+
+          <div class="hero-content reveal-left">
+
+            <div class="hero-badge">
+              <i class="fas fa-graduation-cap"></i>
+              <span>B.Tech CSE Student &bull; Open for Internships &amp; Collaborations</span>
+            </div>
+
+            <h1 class="hero-title">
+              Computer Science Student &amp; <br><span class="gradient-text">Software Developer</span>
+            </h1>
+
+            <div class="hero-subtitle">
+              <span>I am a</span>
+              <span class="typing-text" id="typing-text"></span>
+            </div>
+
+            <p class="hero-description">
+              I enjoy building modern web applications, solving real-world problems, and continuously learning new technologies.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <i class="fas fa-rocket"></i> View Projects
+              </a>
+              <a href="https://drive.google.com/file/d/1o229WRvcZFBqtNSr-udvapdRVtdOedNy/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-glow">
+                <i class="fas fa-file-pdf"></i> Resume
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <i class="fas fa-envelope"></i> Let's Connect
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal-right">
+            <div class="avatar-wrapper">
+              <div class="avatar-glow-blur"></div>
+              <div class="avatar-glow"></div>
+              <div class="avatar-card">
+                <img src="assets/sindhuuja.jpg" alt="Sindhuuja S D" class="avatar-img">
+              </div>
+
+              <!-- Floating Particles surrounding the profile photo -->
+              <span class="avatar-particle p1"></span>
+              <span class="avatar-particle p2"></span>
+              <span class="avatar-particle p3"></span>
+              <span class="avatar-particle p4"></span>
+              <span class="avatar-particle p5"></span>
+
+              <div class="code-badge-floating badge-top-right">
+                <i class="fas fa-code" style="color:var(--accent-cyan);"></i>
+                <span>React.js &bull; Node.js</span>
+              </div>
+
+              <div class="code-badge-floating badge-bottom-left">
+                <i class="fas fa-database" style="color:#c084fc;"></i>
+                <span>Firebase &bull; MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       2. ABOUT SECTION
+       ========================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <i class="fas fa-user-gear"></i> Background &amp; Overview
+          </div>
+          <h2 class="section-title">Building Real Products<br>That Solve Real Problems</h2>
+          <p class="section-subtitle">
+            A look at who I am, what I build, and the values that drive my work.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-content reveal-left">
+            <div class="about-highlight-box">
+              <strong>Profile Summary:</strong> Computer Science &amp; Business Systems student at Bannari Amman Institute of Technology (2023 – Present) building user-focused full-stack web applications with clean code.
+            </div>
+
+            <p style="color:var(--text-muted); line-height:1.8; font-size:1.02rem;">
+              I turn ideas into responsive web systems—from real-time dashboards to community platforms. Passionate about creating software that delivers direct community value.
+            </p>
+
+            <div class="about-tabs">
+              <button class="tab-btn active" data-tab="overview">Overview</button>
+              <button class="tab-btn" data-tab="principles">Values</button>
+              <button class="tab-btn" data-tab="education">Education</button>
+            </div>
+
+            <div class="tab-content active" id="tab-overview">
+              <ul style="list-style:none; color:var(--text-muted); display:flex; flex-direction:column; gap:14px; font-size:0.96rem;">
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-circle-check" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Tech Focus:</strong> Building responsive full-stack applications end-to-end.</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-circle-check" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Core Concepts:</strong> OOP, Basic Data Structures, SDLC, Operating Systems, Networks, and DBMS.</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-circle-check" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Project Impact:</strong> Shipped 3 applications: flood prediction dashboard, single-parent portal, and role-based approval workflows.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-content" id="tab-principles">
+              <ul style="list-style:none; color:var(--text-muted); display:flex; flex-direction:column; gap:14px; font-size:0.96rem;">
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-heart" style="color:var(--accent-purple); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>User-Centered Design:</strong> Designing intuitive, accessible layouts that solve real user needs.</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-people-group" style="color:var(--accent-purple); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Community Impact:</strong> Developing software centered on social and civic impact.</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-seedling" style="color:var(--accent-purple); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Continuous Learning:</strong> Constantly upskilling in full-stack engineering and software architecture.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-content" id="tab-education">
+              <ul style="list-style:none; color:var(--text-muted); display:flex; flex-direction:column; gap:14px; font-size:0.96rem;">
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-graduation-cap" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>B.Tech — Computer Science &amp; Business Systems</strong><br>
+                  Bannari Amman Institute of Technology, Erode &bull; 2023 – Present</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-school" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>HSC &amp; SSLC</strong><br>
+                  Sri Vijay Vidyalaya Matric Higher Secondary School, Tirupathur &bull; 2023</span>
+                </li>
+                <li style="display:flex; align-items:flex-start; gap:12px;">
+                  <i class="fas fa-language" style="color:var(--accent-cyan); margin-top:3px; flex-shrink:0;"></i>
+                  <span><strong>Languages:</strong> English (Fluent) &bull; Tamil (Native)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-features-grid reveal-right">
+
+            <div class="glass-card feature-mini-card">
+              <div class="feature-icon">
+                <i class="fab fa-react"></i>
+              </div>
+              <h4>Frontend Development</h4>
+              <p>Building interactive, responsive UIs with clean state management and intuitive user experiences.</p>
+            </div>
+
+            <div class="glass-card feature-mini-card">
+              <div class="feature-icon">
+                <i class="fas fa-server"></i>
+              </div>
+              <h4>Backend Engineering</h4>
+              <p>Designing secure RESTful APIs to reliably connect front-end interfaces with server databases.</p>
+            </div>
+
+            <div class="glass-card feature-mini-card">
+              <div class="feature-icon">
+                <i class="fas fa-database"></i>
+              </div>
+              <h4>Database &amp; Cloud</h4>
+              <p>Implementing data stores with real-time listeners, querying, and role-based access control.</p>
+            </div>
+
+            <div class="glass-card feature-mini-card">
+              <div class="feature-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <h4>Problem Solving &amp; OOP</h4>
+              <p>Applying core CS concepts and OOP principles to write clean, maintainable software systems.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. SKILLS SECTION
+       ========================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <i class="fas fa-code"></i> Technical Proficiency
+          </div>
+          <h2 class="section-title">Skills &amp; Tech Stack</h2>
+          <p class="section-subtitle">
+            My programming languages, web technologies, tools, and core computer science concepts.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+
+          <!-- Category 1: Programming Languages -->
+          <div class="glass-card skill-category-card reveal-left">
+            <h3 class="category-title">
+              <i class="fas fa-terminal"></i> Programming Languages
+            </h3>
+            <div class="skills-list">
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fab fa-java" style="color:#f89820;"></i> Java</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="82%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fab fa-python" style="color:#3776ab;"></i> Python</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="78%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fas fa-c" style="color:#a8b9cc;"></i> C / C++</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="75%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fas fa-database" style="color:#00f2fe;"></i> SQL</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="80%"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Category 2: Web Technologies & Tools -->
+          <div class="glass-card skill-category-card reveal-right">
+            <h3 class="category-title">
+              <i class="fas fa-globe"></i> Web Technologies &amp; Tools
+            </h3>
+            <div class="skills-list">
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fab fa-react" style="color:#00f2fe;"></i> React.js</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="88%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fab fa-html5" style="color:#e34f26;"></i> HTML5 / CSS3</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fab fa-node-js" style="color:#68a063;"></i> Node.js</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="80%"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fas fa-fire" style="color:#ff9100;"></i> Firebase / MongoDB</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-width="78%"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tech Badges -->
+        <div class="tech-badges-grid reveal">
+          <div class="tech-badge"><i class="fab fa-react"      style="color:#00f2fe;"></i> React.js</div>
+          <div class="tech-badge"><i class="fab fa-html5"      style="color:#e34f26;"></i> HTML5</div>
+          <div class="tech-badge"><i class="fab fa-css3-alt"   style="color:#1572b6;"></i> CSS3</div>
+          <div class="tech-badge"><i class="fab fa-node-js"    style="color:#68a063;"></i> Node.js</div>
+          <div class="tech-badge"><i class="fab fa-python"     style="color:#3776ab;"></i> Python</div>
+          <div class="tech-badge"><i class="fab fa-java"       style="color:#f89820;"></i> Java</div>
+          <div class="tech-badge"><i class="fas fa-fire"       style="color:#ff9100;"></i> Firebase</div>
+          <div class="tech-badge"><i class="fas fa-leaf"       style="color:#4db33d;"></i> MongoDB</div>
+          <div class="tech-badge"><i class="fas fa-database"   style="color:#336791;"></i> MySQL</div>
+          <div class="tech-badge"><i class="fab fa-git-alt"    style="color:#f14e32;"></i> Git &amp; GitHub</div>
+          <div class="tech-badge"><i class="fas fa-brain"      style="color:#c084fc;"></i> OOP &amp; DSA</div>
+          <div class="tech-badge"><i class="fas fa-arrows-spin" style="color:#00f2fe;"></i> SDLC</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. PROJECTS SECTION
+       ========================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <i class="fas fa-laptop-code"></i> Featured Work
+          </div>
+          <h2 class="section-title">Featured Resume Projects</h2>
+          <p class="section-subtitle">
+            Real-world full-stack web platforms demonstrating problem-solving, real-time data handling, and workflow automation.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="analytics">Hydrology & AI</button>
+          <button class="filter-btn" data-filter="workflow">Workflow & EdTech</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <div class="project-card-wrapper reveal" data-category="analytics">
+            <div class="glass-card project-card">
+              <div class="project-thumb">
+                <img src="assets/project1.png" alt="VenaCity — Predictive Hydrology Dashboard">
+                <div class="project-overlay">
+                  <button class="btn btn-primary details-trigger" data-project="1">
+                    <i class="fas fa-eye"></i> Quick View
+                  </button>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-tags">
+                  <span class="tag-pill">React.js</span>
+                  <span class="tag-pill">Firebase</span>
+                  <span class="tag-pill">Hydrology AI</span>
+                  <span class="tag-pill">Data Vis</span>
+                </div>
+                <h3 class="project-title">VenaCity — Predictive Hydrology Dashboard</h3>
+                <p class="project-desc">
+                  Real-time flood prediction dashboard visualizing ward-level telemetry data for disaster response planning.
+                </p>
+                <div class="project-footer">
+                  <button class="details-trigger" data-project="1">
+                    Details <i class="fas fa-arrow-right"></i>
+                  </button>
+                  <div style="display:flex; gap:6px;">
+                    <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card-wrapper reveal" data-category="fullstack">
+            <div class="glass-card project-card">
+              <div class="project-thumb">
+                <img src="assets/project2.png" alt="Community Platform for Single Parents">
+                <div class="project-overlay">
+                  <button class="btn btn-primary details-trigger" data-project="2">
+                    <i class="fas fa-eye"></i> Quick View
+                  </button>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-tags">
+                  <span class="tag-pill">React.js</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">Firebase</span>
+                  <span class="tag-pill">Social Impact</span>
+                </div>
+                <h3 class="project-title">Community Platform for Single Parents</h3>
+                <p class="project-desc">
+                  Secure community platform connecting single parents with shared resources and custom UI.
+                </p>
+                <div class="project-footer">
+                  <button class="details-trigger" data-project="2">
+                    Details <i class="fas fa-arrow-right"></i>
+                  </button>
+                  <div style="display:flex; gap:6px;">
+                    <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card-wrapper reveal" data-category="workflow">
+            <div class="glass-card project-card">
+              <div class="project-thumb">
+                <img src="assets/project3.png" alt="Fee Concession Platform">
+                <div class="project-overlay">
+                  <button class="btn btn-primary details-trigger" data-project="3">
+                    <i class="fas fa-eye"></i> Quick View
+                  </button>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-tags">
+                  <span class="tag-pill">React.js</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">MongoDB</span>
+                  <span class="tag-pill">Role Approval</span>
+                </div>
+                <h3 class="project-title">Digital Fee Concession Platform</h3>
+                <p class="project-desc">
+                  Digital application portal with document uploads and automated multi-tier approval workflows.
+                </p>
+                <div class="project-footer">
+                  <button class="details-trigger" data-project="3">
+                    Details <i class="fas fa-arrow-right"></i>
+                  </button>
+                  <div style="display:flex; gap:6px;">
+                    <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. TIMELINE SECTION
+       ========================================================================== -->
+    <section id="timeline" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <i class="fas fa-timeline"></i> Academic & Engineering Timeline
+          </div>
+          <h2 class="section-title">Education & Milestones</h2>
+          <p class="section-subtitle">
+            Academic progression, core coursework, and engineering milestones.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+
+          <!-- Timeline 1 — Oldest -->
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-date">2023</span>
+              <h3 class="timeline-role">Higher Secondary Education (HSC)</h3>
+              <p class="timeline-company">Sri Vijay Vidyalaya Matric Higher Secondary School • Tirupathur</p>
+              <ul class="timeline-bullets">
+                <li>• Graduated with focus on Mathematics, Physics, and Computer Science.</li>
+                <li>• Developed strong analytical reasoning and logical problem-solving skills.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline 2 -->
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-date">2023 – PRESENT</span>
+              <h3 class="timeline-role">B.Tech, Computer Science &amp; Business Systems</h3>
+              <p class="timeline-company">Bannari Amman Institute of Technology • Erode, TN</p>
+              <ul class="timeline-bullets">
+                <li>• Focused on programming fundamentals, core coursework, and web engineering.</li>
+                <li>• Core: OOP, DBMS, OS, Computer Networks, Data Structures, and SDLC.</li>
+                <li>• Upskilling in full-stack web applications and software architectures.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline 3 -->
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-date">2024 – PRESENT</span>
+              <h3 class="timeline-role">Full-Stack Development &amp; Project Engineering</h3>
+              <p class="timeline-company">Real-World Project Builds &amp; Web Systems</p>
+              <ul class="timeline-bullets">
+                <li>• Developed VenaCity flood prediction dashboard for telemetry visualization.</li>
+                <li>• Built community platform for single parents with responsive UI.</li>
+                <li>• Shipped digital fee concession platform with role-based approval workflows.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline 4 — Career Goal -->
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-date">LOOKING AHEAD</span>
+              <h3 class="timeline-role">Career Goal</h3>
+              <p class="timeline-company">Next Chapter</p>
+              <ul class="timeline-bullets">
+                <li>• Seeking Software Development roles to build scalable products and learn continuously.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. CONTACT SECTION
+       ========================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <div class="section-tag">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </div>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Open to internships, collaborations, and engineering opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info-cards reveal-left">
+
+            <!-- Email -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Direct Email</h4>
+                <p>sindhpvt12@gmail.com</p>
+                <button class="copy-email-btn" id="copy-email-btn">
+                  <i class="fas fa-copy"></i> Copy Email Address
+                </button>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Phone</h4>
+                <p>+91 97872 98922</p>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>Tirupathur, Tamil Nadu, India</p>
+                <p style="font-size:0.85rem; margin-top:4px; color:var(--accent-cyan);">Open to Remote &amp; Hybrid Opportunities</p>
+              </div>
+            </div>
+
+            <!-- Social Profiles -->
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-share-nodes"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Social Profiles</h4>
+                <div style="display:flex; gap:12px; margin-top:10px; flex-wrap:wrap;">
+                  <a href="https://github.com/Sindhuuja-30" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:8px 16px; font-size:0.85rem; gap:6px;"><i class="fab fa-github"></i> GitHub</a>
+                  <a href="https://www.linkedin.com/in/sindhuuja-dhandapani-7016a031b/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:8px 16px; font-size:0.85rem; gap:6px;"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="glass-card contact-form-container reveal-right">
+            <form id="contact-form" novalidate>
+
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" class="form-input" placeholder="e.g. Riya Sharma (Recruiter)" required>
+                <span class="form-error">Please enter your name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="e.g. riya@company.com" required>
+                <span class="form-error">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" class="form-input" placeholder="e.g. Internship Opportunity at XYZ Corp">
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" class="form-textarea" placeholder="Hi Sindhuuja, I came across your portfolio and would love to connect..." required></textarea>
+                <span class="form-error">Please enter your message.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. RESUME DOWNLOAD SECTION
+       ========================================================================== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="glass-card resume-cta-box reveal">
+
+          <div class="section-tag" style="margin-bottom:1rem;">
+            <i class="fas fa-file-arrow-down"></i> Recruiter Quick Access
+          </div>
+
+          <h2 class="section-title" style="font-size:2.4rem;">Looking for a Detailed Resume?</h2>
+
+          <p style="color:var(--text-muted); max-width:650px; margin:0 auto 1.5rem auto;">
+            Download my latest single-page resume or view the interactive preview modal directly.
+          </p>
+
+          <div class="resume-highlights">
+            <span class="resume-tag"><i class="fas fa-circle-check"></i> Single Page Recruiter Format</span>
+            <span class="resume-tag"><i class="fas fa-circle-check"></i> ATS Optimized Keywords</span>
+            <span class="resume-tag"><i class="fas fa-circle-check"></i> Updated August 2026</span>
+          </div>
+
+          <div style="display:flex; justify-content:center; gap:1.2rem; flex-wrap:wrap;">
+            <button class="btn btn-primary" id="view-resume-btn">
+              <i class="fas fa-eye"></i> Preview Resume
+            </button>
+            <a href="https://drive.google.com/uc?export=download&id=1o229WRvcZFBqtNSr-udvapdRVtdOedNy" target="_blank" rel="noopener noreferrer" class="btn btn-glow">
+              <i class="fas fa-download"></i> Download PDF Resume
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">&lt;</span>Sindhuuja<span class="logo-accent">.Dev/&gt;</span>
+      </a>
+
+      <p class="footer-copy">
+        © 2026 Sindhuuja S D. Built with dark futuristic glassmorphism and precision.
+      </p>
+
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+     MODALS
+     ========================================================================== -->
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close" aria-label="Close modal"><i class="fas fa-xmark"></i></button>
+      <div id="project-modal-body">
+        <!-- Dynamic Content Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-container" style="max-width:800px;">
+      <button class="modal-close" aria-label="Close resume preview"><i class="fas fa-xmark"></i></button>
+
+      <div style="border-bottom:1px solid var(--border-color); padding-bottom:1rem; margin-bottom:1.5rem; display:flex; align-items:center; justify-content:space-between;">
+        <div>
+          <h2 class="gradient-text" style="font-size:1.8rem;">Sindhuuja S D - Resume</h2>
+          <p style="color:var(--text-muted); font-size:0.9rem;">B.Tech Computer Science &amp; Business Systems Student</p>
+        </div>
+        <a href="https://drive.google.com/uc?export=download&id=1o229WRvcZFBqtNSr-udvapdRVtdOedNy" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:8px 16px; font-size:0.85rem;">
+          <i class="fas fa-download"></i> Download PDF
+        </a>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:1.5rem; color:var(--text-main); font-size:0.95rem;">
+
+        <div>
+          <h3 style="color:var(--accent-cyan); font-size:1.1rem; border-bottom:1px solid var(--border-color); padding-bottom:4px; margin-bottom:8px;">PROFESSIONAL SUMMARY</h3>
+          <p style="color:var(--text-muted); line-height:1.6;">
+            Passionate CSBS student at Bannari Amman Institute of Technology. Experienced in building responsive full-stack applications using React.js, Node.js, Firebase, and MongoDB with a focus on clean architecture.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="color:var(--accent-cyan); font-size:1.1rem; border-bottom:1px solid var(--border-color); padding-bottom:4px; margin-bottom:8px;">ENGINEERING PROJECTS</h3>
+
+          <div style="margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; font-weight:600;">
+              <span>VenaCity — Predictive Hydrology Dashboard</span>
+              <span style="color:var(--accent-purple); font-family:var(--font-code);">2024</span>
+            </div>
+            <ul style="color:var(--text-muted); padding-left:1.2rem; font-size:0.9rem; margin-top:4px; display:flex; flex-direction:column; gap:4px;">
+              <li>Visualized ward-level telemetry data for flood disaster response.</li>
+              <li>Integrated Firebase database for fast, real-time data sync.</li>
+            </ul>
+          </div>
+
+          <div style="margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; font-weight:600;">
+              <span>Digital Fee Concession Platform</span>
+              <span style="color:var(--accent-purple); font-family:var(--font-code);">2024</span>
+            </div>
+            <ul style="color:var(--text-muted); padding-left:1.2rem; font-size:0.9rem; margin-top:4px; display:flex; flex-direction:column; gap:4px;">
+              <li>Automated eligibility checks and workflows using Node.js and MongoDB.</li>
+              <li>Reduced application processing times and paperwork requirements.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="color:var(--accent-cyan); font-size:1.1rem; border-bottom:1px solid var(--border-color); padding-bottom:4px; margin-bottom:8px;">TECHNICAL SKILLS</h3>
+          <p style="color:var(--text-muted); line-height:1.6;">
+            <strong>Languages:</strong> Java, Python, C/C++, SQL, HTML5/CSS3, JavaScript<br>
+            <strong>Frameworks &amp; Cloud:</strong> React.js, Node.js, Express, Firebase, MongoDB, MySQL, Git/GitHub
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
